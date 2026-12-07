@@ -22,6 +22,27 @@ kısa vadeli enerji tüketimi tahminleri oluşturmaktır.
 ![Tahmin grafiği](outputs/grafikler/06_kore_tahmin_grafigi.png)
 
 
+### Doğrusal Regresyon Grafikleri
+
+**Güney Kore**
+
+![Kore Regresyon](outputs/grafikler/08_regresyon_kore.png)
+
+**Almanya LG30**
+
+![Almanya Regresyon](outputs/grafikler/09_regresyon_almanya.png)
+
+### Pearson Korelasyon Grafikleri
+
+**Güney Kore**
+
+![Kore Korelasyon](outputs/grafikler/10_korelasyon_kore.png)
+
+**Almanya LG30**
+
+![Almanya Korelasyon](outputs/grafikler/11_korelasyon_almanya.png)
+
+
 ## Kullanılan Teknolojiler
 
 - Python
